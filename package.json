@@ -1,0 +1,17 @@
+{
+  "name": "hrt-tracker",
+  "private": true,
+  "workspaces": [
+    "packages/pk-engine",
+    "packages/frontend",
+    "packages/backend"
+  ],
+  "scripts": {
+    "dev": "node node_modules/concurrently/dist/bin/concurrently.js \"npm run dev --workspace=packages/backend\" \"npm run dev --workspace=packages/frontend\"",
+    "build": "npm run build --workspace=packages/pk-engine && npm run build --workspace=packages/backend && npm run build --workspace=packages/frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.4.5"
+  }
+}

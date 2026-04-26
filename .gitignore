@@ -1,0 +1,7 @@
+node_modules/
+docs/
+
+packages/frontend/dist/
+packages/pk-engine/dist/
+
+*.db
