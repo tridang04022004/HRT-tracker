@@ -4,7 +4,7 @@ A simple private, local-first for tracking and simulating hormone levels for peo
 
 ## Core logic
 
-This project rebuilt the pharmacokinetics (PK) model from [HRT-Recorder-PKcomponent-Test](https://github.com/LaoZhong-Mihari/HRT-Recorder-PKcomponent-Test) in to a local web app. It should:
+This project rebuilt the pharmacokinetics (PK) model from [HRT-Recorder-PKcomponent-Test](https://github.com/LaoZhong-Mihari/HRT-Recorder-PKcomponent-Test) into a local web app. It should:
 
 - Tracks your hormone levels based on how your body processes the hormones
 - Allows you to easily switch between different hormone types and delivery methods
